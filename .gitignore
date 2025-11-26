@@ -1,0 +1,23 @@
+# Binaries
+bin/
+server/server
+client/client
+
+# Certificates
+certs/
+server/certs/
+client/certs/
+*.pem
+*.srl
+*.csr
+*.cnf
+
+# Go
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+go.work

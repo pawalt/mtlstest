@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(chmod:*)",
+      "Bash(./gen-certs.sh:*)",
+      "Bash(go mod init:*)",
+      "Bash(make build:*)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "Bash(make client:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
